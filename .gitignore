@@ -1,0 +1,5 @@
+*.key
+*.pem
+*.env
+wg0.conf
+.DS_Store
